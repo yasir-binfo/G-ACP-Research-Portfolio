@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "Please cite the published study when referring to G-ACP."
+title: "G-ACP research portfolio"
+type: software
+authors:
+  - family-names: Akbar
+    given-names: Muhammad Yasir
+preferred-citation:
+  type: article
+  title: "G-ACP: a machine learning approach to the prediction of therapeutic peptides for gastric cancer"
+  authors:
+    - family-names: Azad
+      given-names: Humera
+    - family-names: Akbar
+      given-names: Muhammad Yasir
+    - family-names: Sarfraz
+      given-names: Jawad
+    - family-names: Haider
+      given-names: Waseem
+    - family-names: Riaz
+      given-names: Muhammad Naeem
+    - family-names: Ali
+      given-names: Ghulam Muhammad
+    - family-names: Ghazanfar
+      given-names: Shakira
+  journal: "Journal of Biomolecular Structure and Dynamics"
+  year: 2025
+  volume: 43
+  issue: 16
+  start: 8869
+  end: 8882
+  doi: 10.1080/07391102.2024.2323141
